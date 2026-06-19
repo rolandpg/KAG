@@ -24,7 +24,7 @@ pandas
 pycryptodome
 markdown==3.7
 bs4
-protobuf==3.20.1
+protobuf==5.29.6
 neo4j
 dashscope
 deprecated
