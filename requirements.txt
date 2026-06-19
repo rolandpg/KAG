@@ -22,7 +22,7 @@ numpy>=1.23.1
 pypdf
 pandas
 pycryptodome
-markdown==3.7
+markdown==3.8.1
 bs4
 protobuf==3.20.1
 neo4j
